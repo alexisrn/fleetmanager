@@ -10,3 +10,5 @@ export type Vehicle = {
 }
 
 export type VehicleStatus = "AVAILABLE" | "RENTED" | "MAINTENANCE";
+
+export type VehicleRegistrationData = Omit<Vehicle, "id" | "status">;
